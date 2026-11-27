@@ -164,8 +164,7 @@ python img2txt.py --input doc.png --scale 2
 ```
 img2txt/
 ├── img2txt.py                   # Main script (single-file CLI)
-├── version.py                   # Version string (__version__)
-├── VERSION                      # Bare X.Y.Z, mirrors version.py
+├── VERSION                      # Bare X.Y.Z, mirrors the VERSION literal in img2txt.py
 ├── set-version.bash             # Bump version, commit, tag, push (macOS/Linux)
 ├── set-version.ps1              # Bump version, commit, tag, push (Windows)
 ├── requirements.txt
@@ -185,9 +184,8 @@ the repo root:
 ./set-version.bash -version 1.0.1 -message "Add language auto-detection"
 ```
 
-This updates `VERSION`, `version.py` (`__version__`), and the `<!-- VERSION -->v6.07.05 /
-`<!-- DATE -->09-Jul-2026
-the release build above.
+This updates `VERSION`, the `VERSION` literal hardcoded in `img2txt.py`, and the
+version/date markers at the top of this README that feed the release build above.
 
 ---
 

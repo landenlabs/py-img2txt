@@ -10,9 +10,7 @@ import glob
 import os
 import sys
 
-from version import __version__
-
-VERSION = "v%s" % __version__
+VERSION = "v6.07.05"
 
 
 def expand_inputs(patterns):
